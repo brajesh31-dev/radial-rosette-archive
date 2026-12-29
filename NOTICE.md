@@ -1,0 +1,2 @@
+# Original work and limits
+Radial Rosette Archive is fictional. Independent SVG motifs, code, layout and editorial narrative were authored for this project. Official Framer afterprint listing informed broad poster hierarchy only; no source, assets, historic ornament, exact visual composition, text or fonts copied. No physical fabrication, construction, clients, transactions, audio, license grant, release or package publication.
