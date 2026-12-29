@@ -1,0 +1,9 @@
+{
+  "name": "radial-rosette-archive",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/model.test.mjs",
+    "test:browser": "node tests/browser.cjs"
+  }
+}
