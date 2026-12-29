@@ -1,0 +1,3 @@
+# Accessibility
+Semantic header/nav/main/footer, one H1 and visible skip link. Native select and button controls retain platform semantics; draft status is a status region. The named SVG has separate text receipts of counts, symmetry step, radii, areas and each tip, independent from color. Native table caption and column headers identify data.
+Narrow viewport panels stack without hidden document overflow; reduced-motion disables smooth scrolling. Actual hosted browser tests keyboard and touch-capable contexts at four widths and both motion preferences. These are scoped checks, not comprehensive accessibility conformance.
