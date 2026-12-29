@@ -1,0 +1,3 @@
+# Radial editorial identity
+Ink green, pale yellow and terracotta produce independently authored angular poster compositions. Each plate uses a distinct preset with actual polygon geometry, separate cover and mark. Editorial headlines and short specimen labels provide a quiet gallery language rather than a dashboard. No imported ornament or actual botanical art.
+The workbench places actual SVG petals around radius guides and uses a text table of outer-tip coordinates, per-petal area and aggregate receipts. Controls explicitly distinguish draft and applied settings. Narrow comparative panels stack naturally, maintaining exact source viewBox. The afterprint official Framer listing is broad hierarchy reference only, not copied source/layout/art/text.
