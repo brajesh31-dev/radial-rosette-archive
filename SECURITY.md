@@ -1,0 +1,2 @@
+# Security
+Only allowlisted motif presets and bounded native selectors enter the model. SVG elements use namespace-specific DOM and numeric attributes; text uses textContent. No accounts, persistence, secrets, personal data, uploads or external runtime requests. Report reproducible concerns via repository security reporting if available or a minimal issue without secrets, including commit/browser/synthetic settings. Pinned test tools and scoped deployment permissions used; no exhaustive security guarantee.
