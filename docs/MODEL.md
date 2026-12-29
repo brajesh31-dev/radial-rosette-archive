@@ -1,0 +1,4 @@
+# Radial geometry contract
+Five count choices4/6/8/10/12, three inner radii20/32/44, three outer radii80/100/120, four phase choices0/15/30/45. Finite inputs normalize to nearest supported option (earlier choice wins ties). For count n define step=2π/n, half-step h=π/n and average radius m=(inner+outer)/2.
+At angle a=phase+i*step four points are inner on a, m on a−h, outer on a, m on a+h. Coordinates r*cos and r*sin. SVG adds200 to each, with positive y downward so increasing angle clockwise. Individual area uses shoelace; sum before display rounding. Each petal occupies its angular wedge, with only boundary shoulder contacts, and is a rotational copy.
+Independent oracle constructs local points at zero angle, rotates by successive complex multiplication starting at phase, and compares every coordinate. Independent area formula m*(outer−inner)*sin(h) and radius checks verify all180 settings. No physical construction, materials or historic ornament claims.
