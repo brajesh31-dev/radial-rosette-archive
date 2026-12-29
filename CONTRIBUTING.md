@@ -1,0 +1,2 @@
+# Contributing
+Keep motifs independently authored and virtual. Do not copy historical ornaments, third-party art or physical fabrication designs. Changes to geometry should preserve explicit polar mapping, independent complex-rotation/analytic area oracle and actual SVG browser assertions. Maintain native controls and accessible text receipts. Run model and browser tests before proposing changes. No release or license authority implied.
